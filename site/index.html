@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Born for Coffee — кофейня в Москве. Свежеобжаренный кофе, уютная атмосфера, бесплатный Wi-Fi.">
+    <title>Born for Coffee — Кофейня в Москве</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ПРЕЛОАДЕР -->
+<div class="preloader">
+    <div class="preloader__inner">
+        <span class="preloader__icon"></span>
+        <span>born for coffee</span>
+    </div>
+</div>
+
+<header class="header">
+    <div class="container header__inner">
+        <a href="#" class="logo">
+
+            <span>born for coffee</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="burger" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </label>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li><a href="#about" class="nav__link">О нас</a></li>
+                <li><a href="#menu" class="nav__link">Напитки</a></li>
+                <li><a href="#atmosphere" class="nav__link">Атмосфера</a></li>
+                <li><a href="#contact" class="nav__link">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero__bg">
+        <img src="img/main.jpg" alt="Интерьер кофейни" loading="eager">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+
+        <h1 class="hero__title">born <span>for coffee</span></h1>
+        <p class="hero__desc">Место, где качественный кофе встречается с уютной атмосферой. Приходите насладиться свежеобжаренными зернами и дружеским общением.</p>
+        <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary">
+                <span>Посмотреть меню</span>
+                <span class="btn__arrow">&rarr;</span>
+            </a>
+            <a href="#booking" class="btn btn--ghost">Забронировать столик</a>
+        </div>
+
+</div>
+</section>
+
+<!-- О НАС -->
+<section class="section section--dark" id="about">
+    <div class="container">
+        <span class="section-eyebrow">Наши преимущества</span>
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <p class="section-sub">Каждая деталь продумана для вашего комфорта и удовольствия</p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-card__icon feature-card__icon--coffee"></div>
+                <h3 class="feature-card__title">Свежий кофе</h3>
+                <p class="feature-card__text">Зерна обжариваются еженедельно для максимальной свежести и аромата</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-card__icon feature-card__icon--time"></div>
+                <h3 class="feature-card__title">Удобное время</h3>
+                <p class="feature-card__text">Работаем с 08:00 до 22:00 для вашего комфорта</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-card__icon feature-card__icon--community"></div>
+                <h3 class="feature-card__title">Сообщество</h3>
+                <p class="feature-card__text">Место встречи единомышленников и креативных людей</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-card__icon feature-card__icon--quality"></div>
+                <h3 class="feature-card__title">Качество</h3>
+                <p class="feature-card__text">Используем только премиальные сорта кофе</p>
+            </div>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-item__number">500+</span>
+                <span class="stat-item__label">Довольных гостей в день</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-item__number">15</span>
+                <span class="stat-item__label">Сортов кофе</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-item__number">5.0</span>
+                <span class="stat-item__label">Рейтинг на Яндекс.Картах</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-item__number">24/7</span>
+                <span class="stat-item__label">Бесплатный Wi-Fi</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- МЕНЮ -->
+<section class="section section--dark" id="menu">
+    <div class="container">
+        <span class="section-eyebrow">Меню</span>
+        <h2 class="section-title">Популярные напитки</h2>
+        <p class="section-sub">От классики до авторских рецептов — каждый найдет свой идеальный вкус</p>
+
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-item__img-wrapper">
+                    <img src="img/coffe.jpg" alt="Эспрессо" class="menu-item__img" loading="lazy">
+                    <div class="menu-item__badge">Хит</div>
+                </div>
+                <div class="menu-item__content">
+                    <h3 class="menu-item__name">Эспрессо</h3>
+                    <p class="menu-item__desc">Классический итальянский кофе с насыщенным вкусом</p>
+                    <div class="menu-item__footer">
+                        <span class="menu-item__price">от 150 ₽</span>
+                        <span class="menu-item__volume">30 мл</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-item__img-wrapper">
+                    <img src="img/kap.jpg" alt="Капучино" class="menu-item__img" loading="lazy">
+                    <div class="menu-item__badge">Популярное</div>
+                </div>
+                <div class="menu-item__content">
+                    <h3 class="menu-item__name">Капучино</h3>
+                    <p class="menu-item__desc">С нежной молочной пенкой и латте-артом</p>
+                    <div class="menu-item__footer">
+                        <span class="menu-item__price">от 220 ₽</span>
+                        <span class="menu-item__volume">200 мл</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-item__img-wrapper">
+                    <img src="img/esspresso.jpg" alt="Авторские миксы" class="menu-item__img" loading="lazy">
+                    <div class="menu-item__badge menu-item__badge--new">Новинка</div>
+                </div>
+                <div class="menu-item__content">
+                    <h3 class="menu-item__name">Авторские миксы</h3>
+                    <p class="menu-item__desc">Уникальные рецепты от нашего бариста</p>
+                    <div class="menu-item__footer">
+                        <span class="menu-item__price">от 280 ₽</span>
+                        <span class="menu-item__volume">250 мл</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-footer">
+            <a href="#" class="btn btn--primary">
+                <span>Полное меню </span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- АТМОСФЕРА -->
+<section class="section section--dark" id="atmosphere">
+    <div class="container">
+        <div class="atmo-grid">
+            <div class="atmo-content">
+                <span class="section-eyebrow">Атмосфера</span>
+                <h2 class="section-title section-title--left">Пространство для работы и отдыха</h2>
+                <p class="atmo__text">
+                    Наша кофейня — это больше, чем просто место для кофе. Это пространство, где студенты готовятся к экзаменам, фрилансеры работают над проектами, а друзья встречаются за приятной беседой.
+                </p>
+                <ul class="atmo-features">
+                    <li class="atmo-features__item">
+                        <span class="atmo-features__bullet"></span>
+                        <span>Бесплатный Wi-Fi</span>
+                    </li>
+                    <li class="atmo-features__item">
+                        <span class="atmo-features__bullet"></span>
+                        <span>Розетки у каждого стола</span>
+                    </li>
+                    <li class="atmo-features__item">
+                        <span class="atmo-features__bullet"></span>
+                        <span>Удобные кресла и диваны</span>
+                    </li>
+                    <li class="atmo-features__item">
+                        <span class="atmo-features__bullet"></span>
+                        <span>Приятная фоновая музыка</span>
+                    </li>
+                </ul>
+                <div class="atmo__actions">
+                    <a href="#booking" class="btn btn--primary">Забронировать столик</a>
+                </div>
+            </div>
+            <div class="atmo-gallery">
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-item--1">
+                        <img src="img/atmo1.jpg" alt="Уютный зал" loading="lazy">
+                    </div>
+                    <div class="gallery-item gallery-item--2">
+                        <img src="img/atmo2.jpg" alt="Рабочая зона" loading="lazy">
+                    </div>
+                    <div class="gallery-item gallery-item--3">
+                        <img src="img/atmo3.jpg" alt="Кофе-брейк" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- БРОНИРОВАНИЕ -->
+<section class="section section--dark" id="booking">
+    <div class="container">
+        <span class="section-eyebrow">Бронирование</span>
+        <h2 class="section-title">Забронируйте столик</h2>
+        <p class="section-sub">Заполните форму ниже или позвоните нам</p>
+
+        <div class="booking-card">
+            <form class="booking-form" action="#" method="post">
+                <div class="form-row form-row--3">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Ваше имя *</label>
+                        <input type="text" id="name" name="name" class="form-input" required placeholder="Иван Иванов">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+                    </div>
+                    <div class="form-group">
+                        <label for="guests" class="form-label">Гостей *</label>
+                        <select id="guests" name="guests" class="form-input" required>
+                            <option value="">Выберите</option>
+                            <option value="1">1 человек</option>
+                            <option value="2">2 человека</option>
+                            <option value="3">3 человека</option>
+                            <option value="4">4 человека</option>
+                            <option value="5">5 человек</option>
+                            <option value="6+">6+ человек</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row form-row--2">
+                    <div class="form-group">
+                        <label for="date" class="form-label">Дата *</label>
+                        <input type="date" id="date" name="date" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time" class="form-label">Время *</label>
+                        <input type="time" id="time" name="time" class="form-input" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comment" class="form-label">Комментарий</label>
+                    <textarea id="comment" name="comment" class="form-input" rows="3" placeholder="Особые пожелания..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--full">
+                    <span>Забронировать</span>
+                    <span class="btn__arrow">&rarr;</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="section section--dark" id="contact">
+    <div class="container contact-grid">
+        <div class="contact-info">
+            <span class="section-eyebrow">Свяжитесь с нами</span>
+            <h2 class="section-title section-title--left">Контакты</h2>
+
+            <div class="contact__detail">
+                <div class="contact__detail-icon contact__detail-icon--location">
+                </div>
+                <div>
+                    <div class="contact__detail-label">Адрес</div>
+                    <div class="contact__detail-value">г. Москва, ул. Новосибирская, д. 123</div>
+                </div>
+            </div>
+
+            <div class="contact__detail">
+                <div class="contact__detail-icon contact__detail-icon--phone">
+                </div>
+                <div>
+                    <div class="contact__detail-label">Телефон</div>
+                    <div class="contact__detail-value"><a href="tel:+74951234567">+7 (495) 123-45-67</a></div>
+                </div>
+            </div>
+
+            <div class="contact__detail">
+                <div class="contact__detail-icon contact__detail-icon--email">
+                </div>
+                <div>
+                    <div class="contact__detail-label">Email</div>
+                    <div class="contact__detail-value"><a href="mailto:info@bornforcoffee.ru">info@bornforcoffee.ru</a></div>
+                </div>
+            </div>
+
+            <div class="contact-socials">
+                <a href="#" class="social-link" aria-label="Telegram">Telegram</a>
+                <a href="#" class="social-link" aria-label="WhatsApp">WhatsApp</a>
+                <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+            </div>
+        </div>
+
+        <div class="schedule-box">
+            <h3>График работы</h3>
+            <div class="schedule-item">
+                <span class="day">пн–пт</span>
+                <span class="time">08:00 – 22:00</span>
+            </div>
+            <div class="schedule-item">
+                <span class="day">сб–вс</span>
+                <span class="time">08:00 – 22:00</span>
+            </div>
+            <div class="schedule-note">
+                <span>Всегда открыты для вас</span>
+            </div>
+
+            <div class="map-placeholder">
+                <div class="map-placeholder__icon">
+                </div>
+                <span>г. Москва, ул. Новосибирская, д. 123</span>
+                <a href="https://yandex.ru/maps/213/moscow/?text=Москва%2C%20Новосибирская%20улица%2C%20123&z=16"
+                   class="map-placeholder__link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Открыть в Яндекс.Картах &rarr;
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="section section--dark">
+    <div class="container">
+        <span class="section-eyebrow">Отзывы</span>
+        <h2 class="section-title">Что говорят наши гости</h2>
+
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-card__stars">
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                </div>
+                <p class="review-card__text">"Лучший кофе в городе! Приятная атмосфера и вежливый персонал. Регулярно захожу сюда работать."</p>
+                <div class="review-card__author">
+                    <div class="review-card__avatar">А</div>
+                    <span>Анна М.</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-card__stars">
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                </div>
+                <p class="review-card__text">"Отличное место для встреч с друзьями. Капучино с латте-артом — просто произведение искусства!"</p>
+                <div class="review-card__author">
+                    <div class="review-card__avatar">Д</div>
+                    <span>Дмитрий К.</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-card__stars">
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                    <span class="star"></span>
+                </div>
+                <p class="review-card__text">"Работаю рядом, захожу каждое утро. Эспрессо всегда свежий, круассаны — сказка. Рекомендую!"</p>
+                <div class="review-card__author">
+                    <div class="review-card__avatar">Е</div>
+                    <span>Елена С.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="section section--accent cta-section">
+    <div class="container cta-content">
+        <h2 class="cta-title">Готовы попробовать лучший кофе?</h2>
+        <p class="cta-text">Приходите сегодня и получите скидку 10% на первое посещение</p>
+        <a href="#booking" class="btn btn--dark">Забронировать столик</a>
+    </div>
+</section>
+
+<!-- ФУТЕР -->
+<footer class="footer">
+    <div class="container footer__inner">
+        <div class="footer__brand">
+            <a href="#" class="logo">
+
+                <span>born for coffee</span>
+            </a>
+            <p class="footer__tagline">Качество в каждой чашке с 2024 года</p>
+        </div>
+
+        <nav class="footer__nav">
+            <h4>Навигация</h4>
+            <a href="#about">О нас</a>
+            <a href="#menu">Напитки</a>
+            <a href="#atmosphere">Атмосфера</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+
+        <div class="footer__contacts">
+            <h4>Контакты</h4>
+            <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            <a href="mailto:info@bornforcoffee.ru">info@bornforcoffee.ru</a>
+            <span>г. Москва, ул. Новосибирская, д. 123</span>
+        </div>
+
+        <div class="footer__hours">
+            <h4>Часы работы</h4>
+            <span>пн–пт: 08:00 – 22:00</span>
+            <span>сб–вс: 08:00 – 22:00</span>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container">
+            <p>&copy; 2026 born for coffee. Все права защищены.</p>
+            <a href="#">Политика конфиденциальности</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
